@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Dharshu Jewellery Mart - Login</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+
+            min-height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            background:
+                radial-gradient(
+                    circle at 10% 20%,
+                    #ffd54f,
+                    transparent 25%
+                ),
+
+                radial-gradient(
+                    circle at 90% 80%,
+                    #f48fb1,
+                    transparent 30%
+                ),
+
+                linear-gradient(
+                    135deg,
+                    #6a1b9a,
+                    #e91e63,
+                    #ff9800
+                );
+        }
+
+        /* LOGIN BOX */
+
+        .login-box {
+
+            width: 400px;
+
+            padding: 40px;
+
+            background: white;
+
+            border-radius: 25px;
+
+            text-align: center;
+
+            box-shadow:
+                0 15px 40px
+                rgba(0, 0, 0, 0.30);
+        }
+
+        /* JEWELLERY ICON */
+
+        .logo {
+            font-size: 60px;
+
+            margin-bottom: 10px;
+        }
+
+        /* SHOP NAME */
+
+        h1 {
+
+            color: #7b1fa2;
+
+            font-size: 30px;
+
+            margin-bottom: 10px;
+        }
+
+        .welcome {
+
+            color: #e91e63;
+
+            font-size: 18px;
+
+            margin-bottom: 25px;
+        }
+
+        /* LABEL */
+
+        label {
+
+            display: block;
+
+            text-align: left;
+
+            color: #6a1b9a;
+
+            font-weight: bold;
+
+            margin-top: 15px;
+
+            margin-bottom: 7px;
+        }
+
+        /* INPUT */
+
+        input {
+
+            width: 100%;
+
+            padding: 14px;
+
+            border: 2px solid #e1bee7;
+
+            border-radius: 12px;
+
+            font-size: 15px;
+
+            outline: none;
+        }
+
+        input:focus {
+
+            border-color: #e91e63;
+
+            box-shadow:
+                0 0 8px
+                rgba(233, 30, 99, 0.25);
+        }
+
+        /* LOGIN BUTTON */
+
+        .login-btn {
+
+            width: 100%;
+
+            padding: 14px;
+
+            margin-top: 25px;
+
+            border: none;
+
+            border-radius: 30px;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #7b1fa2,
+                    #e91e63,
+                    #ff9800
+                );
+
+            color: white;
+
+            font-size: 17px;
+
+            font-weight: bold;
+
+            cursor: pointer;
+
+            box-shadow:
+                0 6px 15px
+                rgba(233, 30, 99, 0.30);
+        }
+
+        .login-btn:hover {
+
+            transform: scale(1.03);
+        }
+
+        /* REGISTER */
+
+        .register {
+
+            margin-top: 22px;
+
+            color: #666;
+
+            font-size: 15px;
+        }
+
+        .register a {
+
+            color: #e91e63;
+
+            font-weight: bold;
+
+            text-decoration: none;
+        }
+
+        .register a:hover {
+
+            color: #7b1fa2;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- LOGIN BOX -->
+
+    <div class="login-box">
+
+
+        <!-- JEWELLERY LOGO -->
+
+        <div class="logo">
+            💎
+        </div>
+
+
+        <!-- SHOP NAME -->
+
+        <h1>
+            Dharshu Jewellery Mart
+        </h1>
+
+
+        <p class="welcome">
+            ✨ Welcome Back ✨
+        </p>
+
+
+        <!-- LOGIN FORM -->
+
+        <form onsubmit="loginUser(event)">
+
+
+            <!-- EMAIL -->
+
+            <label>
+                Email Address
+            </label>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                required
+            >
+
+
+            <!-- PASSWORD -->
+
+            <label>
+                Password
+            </label>
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter your password"
+                required
+            >
+
+
+            <!-- LOGIN -->
+
+            <button
+                type="submit"
+                class="login-btn"
+            >
+                🔐 Login
+            </button>
+
+
+        </form>
+
+
+        <!-- REGISTER -->
+
+        <p class="register">
+
+            Don't have an account?
+
+            <a href="register.html">
+                Register
+            </a>
+
+        </p>
+
+
+    </div>
+
+
+    <!-- LOGIN SCRIPT -->
+
+    <script>
+
+        function loginUser(event) {
+
+            event.preventDefault();
+
+            const email =
+                document.getElementById("email").value;
+
+            const password =
+                document.getElementById("password").value;
+
+
+            if (
+                email.trim() !== "" &&
+                password.trim() !== ""
+            ) {
+
+                // Login successful
+                // Open Home Page
+
+                window.location.href =
+                    "home.html";
+
+            }
+
+        }
+
+    </script>
+
+
+</body>
+
+  </html>
