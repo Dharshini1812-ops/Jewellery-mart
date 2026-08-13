@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Dharshu Jewellery Mart</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #fff8fc;
+            color: #333;
+        }
+
+        /* ================= NAVBAR ================= */
+
+        header {
+            background: linear-gradient(
+                90deg,
+                #6a1b9a,
+                #e91e63,
+                #ff9800
+            );
+
+            padding: 18px 50px;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            box-shadow: 0 4px 15px
+                rgba(0,0,0,0.2);
+        }
+
+        .logo {
+            color: white;
+            font-size: 26px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffe082;
+        }
+
+
+        /* ================= HERO ================= */
+
+        .hero {
+
+            min-height: 500px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            text-align: center;
+
+            background:
+
+                radial-gradient(
+                    circle at 10% 20%,
+                    #ffd54f,
+                    transparent 25%
+                ),
+
+                radial-gradient(
+                    circle at 90% 80%,
+                    #f48fb1,
+                    transparent 30%
+                ),
+
+                linear-gradient(
+                    135deg,
+                    #f3e5f5,
+                    #fce4ec,
+                    #fff3e0
+                );
+        }
+
+        .hero h1 {
+
+            font-size: 52px;
+
+            color: #7b1fa2;
+
+            margin-bottom: 15px;
+        }
+
+        .hero h2 {
+
+            color: #e91e63;
+
+            font-size: 28px;
+
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+
+            color: #6a1b9a;
+
+            font-size: 18px;
+
+            margin-bottom: 30px;
+        }
+
+        .shop-btn {
+
+            display: inline-block;
+
+            padding: 15px 40px;
+
+            border-radius: 30px;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #7b1fa2,
+                    #e91e63,
+                    #ff9800
+                );
+
+            color: white;
+
+            text-decoration: none;
+
+            font-weight: bold;
+
+            box-shadow:
+                0 6px 15px
+                rgba(233,30,99,0.3);
+        }
+
+        .shop-btn:hover {
+
+            transform: scale(1.05);
+        }
+
+
+        /* ================= CATEGORIES ================= */
+
+        .categories {
+
+            padding: 55px 30px;
+
+            text-align: center;
+
+            background: white;
+        }
+
+        .section-title {
+
+            color: #7b1fa2;
+
+            font-size: 32px;
+
+            margin-bottom: 35px;
+        }
+
+        .category-container {
+
+            display: flex;
+
+            justify-content: center;
+
+            gap: 25px;
+
+            flex-wrap: wrap;
+        }
+
+        .category-card {
+
+            width: 190px;
+
+            padding: 25px;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    #fff,
+                    #fff0f6
+                );
+
+            border-radius: 20px;
+
+            box-shadow:
+                0 7px 20px
+                rgba(123,31,162,0.15);
+
+            transition: 0.3s;
+        }
+
+        .category-card:hover {
+
+            transform: translateY(-10px);
+
+            box-shadow:
+                0 12px 25px
+                rgba(233,30,99,0.25);
+        }
+
+        .category-icon {
+
+            font-size: 60px;
+
+            margin-bottom: 15px;
+        }
+
+        .category-card h3 {
+
+            color: #e91e63;
+        }
+
+
+        /* ================= PRODUCTS ================= */
+
+        .products {
+
+            padding: 55px 30px;
+
+            text-align: center;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #fff0f6,
+                    #f3e5f5
+                );
+        }
+
+        .product-container {
+
+            display: flex;
+
+            justify-content: center;
+
+            gap: 25px;
+
+            flex-wrap: wrap;
+        }
+
+        .product-card {
+
+            width: 250px;
+
+            padding: 25px;
+
+            background: white;
+
+            border-radius: 20px;
+
+            box-shadow:
+                0 7px 20px
+                rgba(0,0,0,0.12);
+
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+
+            transform: translateY(-10px);
+        }
+
+        .product-image {
+
+            font-size: 75px;
+
+            padding: 20px;
+
+            border-radius: 18px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #fff59d,
+                    #f8bbd0
+                );
+
+            margin-bottom: 18px;
+        }
+
+        .product-card h3 {
+
+            color: #7b1fa2;
+
+            margin-bottom: 10px;
+        }
+
+        .product-card p {
+
+            color: #777;
+
+            margin-bottom: 10px;
+        }
+
+        .price {
+
+            color: #e91e63;
+
+            font-size: 19px;
+
+            font-weight: bold;
+
+            margin: 12px;
+        }
+
+        .product-btn {
+
+            padding: 11px 25px;
+
+            border: none;
+
+            border-radius: 25px;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #e91e63,
+                    #9c27b0
+                );
+
+            color: white;
+
+            font-weight: bold;
+
+            cursor: pointer;
+        }
+
+
+        /* ================= SPECIAL OFFER ================= */
+
+        .offer {
+
+            padding: 45px 20px;
+
+            text-align: center;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #ff9800,
+                    #e91e63,
+                    #7b1fa2
+                );
+
+            color: white;
+        }
+
+        .offer h2 {
+
+            font-size: 30px;
+
+            margin-bottom: 10px;
+        }
+
+        .offer p {
+
+            font-size: 18px;
+        }
+
+
+        /* ================= FOOTER ================= */
+
+        footer {
+
+            background: #4a145f;
+
+            color: white;
+
+            text-align: center;
+
+            padding: 22px;
+        }
+
+
+        /* ================= MOBILE ================= */
+
+        @media (max-width: 700px) {
+
+            header {
+
+                flex-direction: column;
+
+                gap: 15px;
+
+                padding: 20px;
+            }
+
+            nav {
+
+                text-align: center;
+            }
+
+            nav a {
+
+                margin: 7px;
+            }
+
+            .hero h1 {
+
+                font-size: 35px;
+            }
+
+            .hero h2 {
+
+                font-size: 22px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <div class="logo">
+            💎 Dharshu Jewellery Mart
+        </div>
+
+        <nav>
+
+            <a href="home.html">
+                Home
+            </a>
+
+            <a href="#categories">
+                Categories
+            </a>
+
+            <a href="#products">
+                Products
+            </a>
+
+            <a href="login.html">
+                Logout
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div>
+
+            <h1>
+                ✨ Welcome to Dharshu Jewellery Mart ✨
+            </h1>
+
+            <h2>
+                Shine Bright. Feel Beautiful.
+            </h2>
+
+            <p>
+                Discover beautiful jewellery
+                for every special moment.
+            </p>
+
+            <a
+                href="#products"
+                class="shop-btn"
+            >
+                🛍️ Shop Now
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CATEGORIES ================= -->
+
+    <section
+        class="categories"
+        id="categories"
+    >
+
+        <h2 class="section-title">
+            💖 Shop By Category
+        </h2>
+
+        <div class="category-container">
+
+
+            <div class="category-card">
+
+                <div class="category-icon">
+                    💍
+                </div>
+
+                <h3>
+                    Rings
+                </h3>
+
+            </div>
+
+
+            <div class="category-card">
+
+                <div class="category-icon">
+                    📿
+                </div>
+
+                <h3>
+                    Necklaces
+                </h3>
+
+            </div>
+
+
+            <div class="category-card">
+
+                <div class="category-icon">
+                    ✨
+                </div>
+
+                <h3>
+                    Earrings
+                </h3>
+
+            </div>
+
+
+            <div class="category-card">
+
+                <div class="category-icon">
+                    💫
+                </div>
+
+                <h3>
+                    Bracelets
+                </h3>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PRODUCTS ================= -->
+
+    <section
+        class="products"
+        id="products"
+    >
+
+        <h2 class="section-title">
+            🌟 Featured Jewellery
+        </h2>
+
+        <div class="product-container">
+
+
+            <div class="product-card">
+
+                <div class="product-image">
+                    💍
+                </div>
+
+                <h3>
+                    Elegant Ring
+                </h3>
+
+                <p>
+                    Beautiful designer ring
+                </p>
+
+                <div class="price">
+                    ₹2,999
+                </div>
+
+                <button class="product-btn">
+                    View Product
+                </button>
+
+            </div>
+
+
+            <div class="product-card">
+
+                <div class="product-image">
+                    📿
+                </div>
+
+                <h3>
+                    Designer Necklace
+                </h3>
+
+                <p>
+                    Elegant necklace collection
+                </p>
+
+                <div class="price">
+                    ₹5,999
+                </div>
+
+                <button class="product-btn">
+                    View Product
+                </button>
+
+            </div>
+
+
+            <div class="product-card">
+
+                <div class="product-image">
+                    ✨
+                </div>
+
+                <h3>
+                    Stylish Earrings
+                </h3>
+
+                <p>
+                    Perfect for every occasion
+                </p>
+
+                <div class="price">
+                    ₹1,999
+                </div>
+
+                <button class="product-btn">
+                    View Product
+                </button>
+
+            </div>
+
+
+            <div class="product-card">
+
+                <div class="product-image">
+                    💫
+                </div>
+
+                <h3>
+                    Gold Bracelet
+                </h3>
+
+                <p>
+                    Classic beautiful bracelet
+                </p>
+
+                <div class="price">
+                    ₹3,999
+                </div>
+
+                <button class="product-btn">
+                    View Product
+                </button>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= OFFER ================= -->
+
+    <section class="offer">
+
+        <h2>
+            🎁 Special Jewellery Collection
+        </h2>
+
+        <p>
+            ✨ Make every occasion more beautiful with Dharshu Jewellery ✨
+        </p>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+            © 2026 Dharshu Jewellery Mart
+        </p>
+
+        <p>
+            💎 Jewellery for Every Special Moment 💎
+        </p>
+
+    </footer>
+
+
+</body>
+
+              </html>
