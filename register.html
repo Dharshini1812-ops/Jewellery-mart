@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Dharshu Jewellery Mart - Register</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+
+            min-height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            padding: 25px;
+
+            background:
+                radial-gradient(
+                    circle at 10% 20%,
+                    #ffd54f,
+                    transparent 25%
+                ),
+
+                radial-gradient(
+                    circle at 90% 80%,
+                    #f48fb1,
+                    transparent 30%
+                ),
+
+                linear-gradient(
+                    135deg,
+                    #6a1b9a,
+                    #e91e63,
+                    #ff9800
+                );
+        }
+
+        .register-box {
+
+            width: 430px;
+
+            padding: 35px;
+
+            background: white;
+
+            border-radius: 25px;
+
+            text-align: center;
+
+            box-shadow:
+                0 15px 40px
+                rgba(0, 0, 0, 0.3);
+        }
+
+        .logo {
+            font-size: 55px;
+            margin-bottom: 8px;
+        }
+
+        h1 {
+
+            color: #7b1fa2;
+
+            font-size: 29px;
+
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+
+            color: #e91e63;
+
+            font-size: 17px;
+
+            margin-bottom: 20px;
+        }
+
+        form {
+            text-align: left;
+        }
+
+        label {
+
+            display: block;
+
+            margin-top: 12px;
+            margin-bottom: 6px;
+
+            color: #6a1b9a;
+
+            font-weight: bold;
+        }
+
+        input {
+
+            width: 100%;
+
+            padding: 12px;
+
+            border: 2px solid #e1bee7;
+
+            border-radius: 10px;
+
+            font-size: 15px;
+
+            outline: none;
+        }
+
+        input:focus {
+
+            border-color: #e91e63;
+
+            box-shadow:
+                0 0 8px
+                rgba(233, 30, 99, 0.25);
+        }
+
+        .register-btn {
+
+            width: 100%;
+
+            padding: 14px;
+
+            margin-top: 22px;
+
+            border: none;
+
+            border-radius: 30px;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #7b1fa2,
+                    #e91e63,
+                    #ff9800
+                );
+
+            color: white;
+
+            font-size: 17px;
+
+            font-weight: bold;
+
+            cursor: pointer;
+
+            box-shadow:
+                0 6px 15px
+                rgba(233, 30, 99, 0.3);
+        }
+
+        .register-btn:hover {
+
+            transform: scale(1.03);
+        }
+
+        .login-text {
+
+            margin-top: 20px;
+
+            color: #666;
+        }
+
+        .login-text a {
+
+            color: #e91e63;
+
+            font-weight: bold;
+
+            text-decoration: none;
+        }
+
+        .login-text a:hover {
+
+            color: #7b1fa2;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <div class="register-box">
+
+
+        <!-- LOGO -->
+
+        <div class="logo">
+            💎
+        </div>
+
+
+        <!-- SHOP NAME -->
+
+        <h1>
+            Dharshu Jewellery Mart
+        </h1>
+
+
+        <p class="subtitle">
+            ✨ Create Your Account ✨
+        </p>
+
+
+        <!-- REGISTER FORM -->
+
+        <form onsubmit="registerUser(event)">
+
+
+            <label>
+                Full Name
+            </label>
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your full name"
+                required
+            >
+
+
+            <label>
+                Email Address
+            </label>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                required
+            >
+
+
+            <label>
+                Phone Number
+            </label>
+
+            <input
+                type="tel"
+                id="phone"
+                placeholder="Enter your phone number"
+                required
+            >
+
+
+            <label>
+                Password
+            </label>
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Create your password"
+                required
+            >
+
+
+            <label>
+                Confirm Password
+            </label>
+
+            <input
+                type="password"
+                id="confirmPassword"
+                placeholder="Confirm your password"
+                required
+            >
+
+
+            <button
+                type="submit"
+                class="register-btn"
+            >
+                ✨ Create Account
+            </button>
+
+
+        </form>
+
+
+        <!-- LOGIN LINK -->
+
+        <p class="login-text">
+
+            Already have an account?
+
+            <a href="login.html">
+                Login
+            </a>
+
+        </p>
+
+
+    </div>
+
+
+    <!-- REGISTER SCRIPT -->
+
+    <script>
+
+        function registerUser(event) {
+
+            event.preventDefault();
+
+            const password =
+                document.getElementById("password").value;
+
+            const confirmPassword =
+                document.getElementById("confirmPassword").value;
+
+
+            if (password !== confirmPassword) {
+
+                alert("Passwords do not match!");
+
+                return;
+            }
+
+
+            alert("Registration successful!");
+
+
+            window.location.href =
+                "login.html";
+
+        }
+
+    </script>
+
+
+</body>
+
+</html>
